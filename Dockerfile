@@ -7,8 +7,8 @@
 # Updating the package: change HIBISCUS_VERSION and HIBISCUS_SHA256 together. The value is the content of
 # the vendor's hibiscus-server-<version>.zip.SHA-256 file, and the workflow Signature checks the PGP
 # signature of the package that has it.
-ARG HIBISCUS_VERSION=2.12.4
-ARG HIBISCUS_SHA256=ffe6d7e149f03f2e60915592a35d9872a0660c01338f97167d5eb5866c6ec3bb
+ARG HIBISCUS_VERSION=2.14.0
+ARG HIBISCUS_SHA256=6b1946bd9b838d8abca934fb82cf406d9dd12fc30bd04719c211f51d982b516e
 
 FROM eclipse-temurin:21-jdk-noble@sha256:43151467884a80872f6b3683c08969a8d07188ce3d0c357da52bb7e931c350c1 AS build
 ARG HIBISCUS_VERSION
